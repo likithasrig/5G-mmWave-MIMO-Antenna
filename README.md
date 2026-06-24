@@ -31,5 +31,18 @@ Designed a compact self-isolated MIMO antenna for 5G millimeter-wave communicati
 
 ## Documentation
 
-- Project Report
-- Research Paper
+- Project Report: MIMO_Antenna_Project_Report.pdf
+
+- Research Paper: MIMO_Antenna_Research_Paper.pdf
+
+## Antenna Design
+
+![Antenna Design](antenna_design.png)
+
+## Proposed Configurations
+
+![MIMO Configurations](mimo_configurations.png)
+
+## Radiation Patterns
+
+![Radiation Patterns](radiation_patterns.png)
